@@ -1,8 +1,6 @@
-import { useState } from 'react'
-import { Outlet } from 'react-router-dom'
+import { Outlet } from "react-router-dom";
 
 function App() {
-
   return (
     <>
       <div id="sidebar">
@@ -16,15 +14,8 @@ function App() {
               type="search"
               name="q"
             />
-            <div
-              id="search-spinner"
-              aria-hidden
-              hidden={true}
-            />
-            <div
-              className="sr-only"
-              aria-live="polite"
-            ></div>
+            <div id="search-spinner" aria-hidden hidden={true} />
+            <div className="sr-only" aria-live="polite"></div>
           </form>
           <form method="post">
             <button type="submit">New</button>
@@ -45,7 +36,7 @@ function App() {
         <Outlet />
       </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
